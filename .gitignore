@@ -1,0 +1,43 @@
+
+# Python cache files
+
+__pycache__/
+*.pyc
+*.pyo
+
+
+
+# Virtual environments
+
+venv/
+.venv/
+env/
+.env/
+
+
+# Jupyter Notebook
+
+.ipynb_checkpoints/
+
+
+# OS-generated files
+
+.DS_Store
+Thumbs.db
+
+
+# IDE / Editor settings
+
+.vscode/
+.idea/
+
+# Logs & temp files
+
+*.log
+*~
+
+
+# Generated outputs (NOT source data)
+
+results/
+figures/
